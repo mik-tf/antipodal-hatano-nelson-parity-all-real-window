@@ -1,0 +1,25 @@
+import AntipodalHatanoNelson
+
+#print axioms AntipodalHatanoNelson.cheb_pell
+#print axioms AntipodalHatanoNelson.schur_secular_identity
+#print axioms AntipodalHatanoNelson.chebU_cos
+#print axioms AntipodalHatanoNelson.angular_translation_formula
+#print axioms AntipodalHatanoNelson.chebE_chebO_eq
+#print axioms AntipodalHatanoNelson.chebP_sq_eq
+#print axioms AntipodalHatanoNelson.hasDerivAt_polyProd
+#print axioms AntipodalHatanoNelson.hasDerivAt_inv_polyProd
+#print axioms AntipodalHatanoNelson.reciprocal_poly_second_deriv
+#print axioms AntipodalHatanoNelson.reciprocal_poly_second_deriv_pos
+#print axioms AntipodalHatanoNelson.reciprocal_poly_strict_convex
+#print axioms AntipodalHatanoNelson.opposite_real_no_root_below
+#print axioms AntipodalHatanoNelson.opposite_real_strict_mono
+#print axioms AntipodalHatanoNelson.opposite_real_unique_root
+#print axioms AntipodalHatanoNelson.opposite_real_blockade
+#print axioms AntipodalHatanoNelson.angular_lobe_ordering
+#print axioms AntipodalHatanoNelson.odd_m_zero_values
+#print axioms AntipodalHatanoNelson.odd_m_zero_derivative
+#print axioms AntipodalHatanoNelson.even_m_zero_values
+#print axioms AntipodalHatanoNelson.chebP_three
+#print axioms AntipodalHatanoNelson.witness_m3_all_real_window
+#print axioms AntipodalHatanoNelson.witness_m3_reentrant_quartic
+#print axioms AntipodalHatanoNelson.witness_m3_critical_ep4

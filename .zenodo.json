@@ -1,0 +1,31 @@
+{
+  "title": "Complete Real-Spectrum Classification, Parity Dichotomy, and Open All-Real Window in the Zero-Sum Two-Antipodal-Impurity Hatano-Nelson Ring",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/antipodal-hatano-nelson-parity-all-real-window",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We classify the real spectrum of the 2M-site periodic Hatano-Nelson ring with two zero-sum antipodal impurities. Real opposite impurities always yield exactly two real eigenvalues. PT-symmetric gain-loss exhibits a parity dichotomy: even M climbs monotonically to 2M-2, while odd M opens a bounded all-real 2M window iff 4 sinh^2(M g) &lt; 4/(M^2 - 1).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Hatano-Nelson model",
+    "non-Hermitian quantum mechanics",
+    "PT symmetry",
+    "Chebyshev polynomials",
+    "exceptional points",
+    "spectral classification"
+  ],
+  "language": "eng"
+}

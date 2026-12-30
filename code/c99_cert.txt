@@ -1,0 +1,51 @@
+==========================================================================
+Zero-libm C99 Exact Sturm Certifier: Two-Antipodal-Impurity Hatano-Nelson
+Arithmetic: 2048-bit exact signed BigInt | FMA=0 | No libm | No float
+==========================================================================
+  [PASS] Thm2 real blockade M=2, v=0, C=1/2             | M=2 sig=0/1 C=1/2 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm2 real blockade M=3, v=3/2, C=1/8           | M=3 sig=-9/4 C=1/8 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm2 real blockade M=4, v=5, C=3/2             | M=4 sig=-25/1 C=3/2 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm2 real blockade M=5, v=2, C=1/6             | M=5 sig=-4/1 C=1/6 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=2, C=1/2, gam2=1/2 -> 2 real       | M=2 sig=1/2 C=1/2 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=2, C=1/2, gam2=100 -> 2 real       | M=2 sig=100/1 C=1/2 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=4, C=1/5, gam2=2 -> 2 real         | M=4 sig=2/1 C=1/5 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=4, C=1/5, gam2=3 -> 6 real         | M=4 sig=3/1 C=1/5 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=4, C=1/5, gam2=50 -> 6 real        | M=4 sig=50/1 C=1/5 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=6, C=1/8, gam2=1 -> 2 real         | M=6 sig=1/1 C=1/8 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=6, C=1/8, gam2=5/2 -> 6 real       | M=6 sig=5/2 C=1/8 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 even M=6, C=1/8, gam2=9/2 -> 10 real      | M=6 sig=9/2 C=1/8 -> pos_x=5 (n_real_distinct=10), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/8, gam2=1/2 (below window)   | M=3 sig=1/2 C=1/8 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/8, gam2=4 (ALL-REAL=6)       | M=3 sig=4/1 C=1/8 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/8, gam2=65/16 (ALL-REAL=6)   | M=3 sig=65/16 C=1/8 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/8, gam2=33/8=4+C (x=0 EP2)   | M=3 sig=33/8 C=1/8 -> pos_x=2 (n_real_distinct=5), z_mult=1, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/8, gam2=5 (reentrant=4)      | M=3 sig=5/1 C=1/8 -> pos_x=2 (n_real_distinct=4), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1/2, gam2=9/2 (EP4 at x=0)     | M=3 sig=9/2 C=1/2 -> pos_x=1 (n_real_distinct=3), z_mult=2, gcd_deg=1
+  [PASS] Thm3 odd M=3, C=1/2, gam2=5 -> 4 real          | M=3 sig=5/1 C=1/2 -> pos_x=2 (n_real_distinct=4), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1, gam2=9/2 -> 2 real          | M=3 sig=9/2 C=1/1 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1, gam2=5=4+C -> x=0 EP2       | M=3 sig=5/1 C=1/1 -> pos_x=1 (n_real_distinct=3), z_mult=1, gcd_deg=0
+  [PASS] Thm3 odd M=3, C=1, gam2=6 -> 4 real            | M=3 sig=6/1 C=1/1 -> pos_x=2 (n_real_distinct=4), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/10, gam2=1/2 -> 2 real       | M=5 sig=1/2 C=1/10 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/10, gam2=2 -> 6 real         | M=5 sig=2/1 C=1/10 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/10, gam2=41/10=4+C (x=0 EP2) | M=5 sig=41/10 C=1/10 -> pos_x=4 (n_real_distinct=9), z_mult=1, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/10, gam2=4.09 (ALL-REAL=10)  | M=5 sig=409/100 C=1/10 -> pos_x=5 (n_real_distinct=10), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/10, gam2=5 (reentrant=8)     | M=5 sig=5/1 C=1/10 -> pos_x=4 (n_real_distinct=8), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/4, gam2=4.2 -> 6 real        | M=5 sig=42/10 C=1/4 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=5, C=1/4, gam2=5 -> 8 real (no 10)  | M=5 sig=5/1 C=1/4 -> pos_x=4 (n_real_distinct=8), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=7, C=1/20, gam2=4.049 (ALL-REAL=14) | M=7 sig=4049/1000 C=1/20 -> pos_x=7 (n_real_distinct=14), z_mult=0, gcd_deg=0
+  [PASS] Thm3 odd M=7, C=1/20, gam2=5 (reentrant=12)    | M=7 sig=5/1 C=1/20 -> pos_x=6 (n_real_distinct=12), z_mult=0, gcd_deg=0
+  [PASS] Blockade check (M=3, v=3/2, C=1/8): roots above 4+v^2=25/4 is 1
+
+--- Paired Sabotage / Mutation Controls ---
+  [PASS] control_unsabotaged (M=3, C=1/8, gam2=65/16)   | M=3 sig=65/16 C=1/8 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  [FAIL] mutant_wrong_sign_C (expect rejection)         | M=3 sig=65/16 C=-1/8 -> pos_x=0 (n_real_distinct=0), z_mult=0, gcd_deg=0
+  [FAIL] mutant_opposite_sigma (expect rejection)       | M=3 sig=-65/16 C=1/8 -> pos_x=1 (n_real_distinct=2), z_mult=0, gcd_deg=0
+  [FAIL] mutant_false_all_real_large_C (expect rejection) | M=3 sig=5/1 C=1/1 -> pos_x=1 (n_real_distinct=3), z_mult=1, gcd_deg=0
+  [FAIL] mutant_even_M4_false_all_real (expect rejection) | M=4 sig=10/1 C=1/4 -> pos_x=3 (n_real_distinct=6), z_mult=0, gcd_deg=0
+  Sabotage summary: control_rc=0, mutants_rejected=(1,1,1,1) -> ALL CONTROLS VERIFIED
+
+C99 certifier summary: 32 cases, failures=0, overflow=0
+
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (objdump O0=0, O2=0)
+-O0 == -O2 == UBSan+ASan (sha256=986f0df7a0f85ee9458c792612b2182255cb268534f7f7f274768b890aa22e59)

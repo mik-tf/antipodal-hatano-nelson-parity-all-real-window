@@ -1,0 +1,24 @@
+[1/5] Checking Theorem 1 (exact secular polynomial & 1D eigenspaces)...
+  PASS: M=2..10, max relative det error < 1e-12, all eigenspaces 1D.
+[2/5] Checking Theorem 2 (opposite real impurity blockade n_real = 2)...
+  PASS: 135 configurations across M=2..10, v in [0, 30], all numerically observed n_real=2 and single 50-digit root above 4+v^2.
+[3/5] Checking Theorem 3 (parity classification, lobe ordering, open all-real window)...
+  Even M= 2: thresholds=[] -> n_real=[2, 2] (max 2 < 4)
+  Even M= 4: thresholds=[2.99667] -> n_real=[2, 6] (max 6 < 8)
+  Even M= 6: thresholds=[1.57602 3.7491 ] -> n_real=[2, 6, 10] (max 10 < 12)
+  Even M= 8: thresholds=[0.9381  2.62815 3.98059] -> n_real=[2, 6, 10, 14] (max 14 < 16)
+  Even M=10: thresholds=[0.61609 1.85237 3.18885 4.07262] -> n_real=[2, 6, 10, 14, 18] (max 18 < 20)
+  Odd  M= 3 (C=0.12500 < 0.50000): window=(3.944941, 4.125000), n_real=[2, 6, 4]
+  Odd  M= 3 (C=1.00000 > 0.50000): 4+C=5.00000, n_real(below)=2 -> n_real(above)=4 (never 6)
+  Odd  M= 5 (C=0.04167 < 0.16667): window=(3.975795, 4.041667), n_real=[2, 6, 10, 8]
+  Odd  M= 5 (C=0.33333 > 0.16667): 4+C=4.33333, n_real(below)=6 -> n_real(above)=8 (never 10)
+  Odd  M= 7 (C=0.02083 < 0.08333): window=(3.987076, 4.020833), n_real=[2, 6, 10, 14, 12]
+  Odd  M= 7 (C=0.16667 > 0.08333): 4+C=4.16667, n_real(below)=10 -> n_real(above)=12 (never 14)
+  Odd  M= 9 (C=0.01250 < 0.05000): window=(3.992042, 4.012500), n_real=[2, 6, 10, 14, 18, 16]
+  Odd  M= 9 (C=0.10000 > 0.05000): 4+C=4.10000, n_real(below)=14 -> n_real(above)=16 (never 18)
+[4/5] Checking critical EP4 (C = 4/(M^2-1)) and large-gamma asymptotics...
+  PASS: M=3,5,7 critical C=4/(M^2-1) has exact x^2 (EP4) factor & nullities [1,2,3,4,4] (M=3,5); large-gamma=200 asymptotic err < 1e-5.
+[5/5] Checking boundary stress points (M=3 exact thresholds, near-0 g, large M=10)...
+  PASS: M=3, C=1/8 open window (3.94494079, 4.12500000) transitions 2->6->4; near-0 g=1e-4 & M=10 verified.
+
+ALL 5 VERIFICATION SUITES PASSED (0 failures, 0 scipy dependencies).

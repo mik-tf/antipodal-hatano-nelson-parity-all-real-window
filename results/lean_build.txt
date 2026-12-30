@@ -1,0 +1,45 @@
+=== lake build ===
+⚠ [18250/18264] Replayed AntipodalHatanoNelson.Defs
+warning: AntipodalHatanoNelson/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18264] Ran AntipodalHatanoNelson.Defs:irArts
+warning: AntipodalHatanoNelson/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18260/18264] Built AntipodalHatanoNelson.WitnessM3 (8.9s)
+✔ [18262/18264] Built AntipodalHatanoNelson (5.9s)
+Build completed successfully (18264 jobs).
+BUILD_EXIT=0
+=== AxiomAudit ===
+'AntipodalHatanoNelson.cheb_pell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.schur_secular_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.chebU_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.angular_translation_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.chebE_chebO_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.chebP_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.hasDerivAt_polyProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.hasDerivAt_inv_polyProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.reciprocal_poly_second_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.reciprocal_poly_second_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.reciprocal_poly_strict_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.opposite_real_no_root_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.opposite_real_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.opposite_real_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.opposite_real_blockade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.angular_lobe_ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.odd_m_zero_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.odd_m_zero_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.even_m_zero_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.chebP_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.witness_m3_all_real_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.witness_m3_reentrant_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntipodalHatanoNelson.witness_m3_critical_ep4' depends on axioms: [propext, Classical.choice, Quot.sound]
+AUDIT_EXIT=0
+=== leanchecker ===
+CHECKER_OK AntipodalHatanoNelson.Defs exit=0
+CHECKER_OK AntipodalHatanoNelson.ChebyshevSecular exit=0
+CHECKER_OK AntipodalHatanoNelson.ReciprocalConvex exit=0
+CHECKER_OK AntipodalHatanoNelson.RealBlockade exit=0
+CHECKER_OK AntipodalHatanoNelson.LobeAndEndpoint exit=0
+CHECKER_OK AntipodalHatanoNelson.WitnessM3 exit=0
+LEAN_EXIT=0
+=== lean-challenge-check ===
+ok   lean-challenge-check: 14 theorem(s), 111 lines, sha256=dc57504bd3d04e0a6690632727c1aae4967d2a29349a0521508c8c53ffbd11dd
+CHALLENGE_EXIT=0
