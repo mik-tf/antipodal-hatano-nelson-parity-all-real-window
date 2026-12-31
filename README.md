@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822577.svg)](https://doi.org/10.5281/zenodo.25822577)
+
+Archived at [doi:10.5281/zenodo.25822577](https://doi.org/10.5281/zenodo.25822577).
 
 This research paper establishes the exact polynomial secular equation and complete real-spectrum classification of the `2M`-site (`M >= 2`) periodic Hatano-Nelson ring with nonreciprocal hopping `e^{+- g}` (`g > 0`) and two antipodal impurities `v_1 |0><0| + v_2 |M><M|` of zero total potential `v_1 + v_2 = 0`.
 
@@ -42,7 +46,7 @@ The Lean 4 project (`lean/`) builds cleanly (`lake build`, 18,264 jobs, exit 0, 
 
 ## Cite as
 
-Michaël Perreault, *Complete Real-Spectrum Classification, Parity Dichotomy, and Open All-Real Window in the Zero-Sum Two-Antipodal-Impurity Hatano-Nelson Ring*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Complete Real-Spectrum Classification, Parity Dichotomy, and Open All-Real Window in the Zero-Sum Two-Antipodal-Impurity Hatano-Nelson Ring*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

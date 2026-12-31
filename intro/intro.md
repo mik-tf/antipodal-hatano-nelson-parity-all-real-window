@@ -2,7 +2,7 @@
 title: "Parity and open real windows in an asymmetric ring with balanced opposite impurities"
 description: "A plain-language introduction to the paper: in an asymmetric quantum ring with two opposite boundary sites of zero total potential, alternating gain and loss can restore a completely real set of vibration frequencies in an open window only when the half-ring length is odd and the directional asymmetry stays below an exact threshold."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Parity and open real windows"
 
 **Keywords.** Hatano-Nelson model; non-Hermitian ring; PT symmetry; parity dichotomy; exceptional points.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822577](https://doi.org/10.5281/zenodo.25822577). This text is licensed under CC BY 4.0.*
 
 # Asymmetric rings and complex frequencies {#sec.oneway}
 

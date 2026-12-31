@@ -2,7 +2,7 @@
 title: "Complete Real-Spectrum Classification, Parity Dichotomy, and Open All-Real Window in the Zero-Sum Two-Antipodal-Impurity Hatano-Nelson Ring"
 description: "We classify the real spectrum of the 2M-site periodic Hatano-Nelson ring with two zero-sum antipodal impurities: opposite real impurities always leave two real eigenvalues, whereas PT gain-loss follows a sharp parity dichotomy. Even M climbs monotonically to at most 2M-2, while odd M at least 3 opens a bounded all-real 2M window iff 4 sinh^2(M g) stays below 4/(M^2 - 1)."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 47B36 (primary); 47A75, 81Q12, 33C45 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822577](https://doi.org/10.5281/zenodo.25822577). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}{Proposition}
@@ -400,7 +400,7 @@ We have completely classified the real spectrum of the $2M$-site periodic Hatano
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 formalization (`lean/`), the zero-libm C99 Sturm certifier, Python verification suite, and figure generator (`code/`), archived logs (`results/`), figures (`figures/`), and the companion introduction (`intro/`). Scripts use Python 3 (`numpy`, `sympy`, `mpmath`, `matplotlib`): `make check` runs Python checks, `make c99` runs the C99 Sturm certifier, `make figures` redraws all figures, `make pdf` compiles the PDFs, and `make lean` builds Lean (`elan`). The code and data are archived at https://github.com/mik-tf/antipodal-hatano-nelson-parity-all-real-window; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 formalization (`lean/`), the zero-libm C99 Sturm certifier, Python verification suite, and figure generator (`code/`), archived logs (`results/`), figures (`figures/`), and the companion introduction (`intro/`). Scripts use Python 3 (`numpy`, `sympy`, `mpmath`, `matplotlib`): `make check` runs Python checks, `make c99` runs the C99 Sturm certifier, `make figures` redraws all figures, `make pdf` compiles the PDFs, and `make lean` builds Lean (`elan`). The code and data are archived at https://github.com/mik-tf/antipodal-hatano-nelson-parity-all-real-window (DOI: 10.5281/zenodo.25822577).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
